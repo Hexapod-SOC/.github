@@ -2,6 +2,8 @@
 
 A modular hexapod robot project controlled via AI, combining mechanics, electronics, and software into one functional system. Built as a personal/side project using Rust, Python, and a variety of sensors for autonomous movement and environmental awareness.
 
+Project PDF (SK): [SOC_HEXAPOD.pdf](https://raw.githubusercontent.com/Hexapod-SOC/.github/refs/heads/main/public/SOC_HEXAPOD.pdf)
+
 ---
 
 ## Overview
